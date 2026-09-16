@@ -1,16 +1,15 @@
-import { test, expect } from '@playwright.test';
+import { test, expect } from '@playwright/test';
 import path from 'path';
 
 test.describe('Strict Mathematical & Graph Interactive Verification Suite', () => {
 
   test('Strict KaTeX LaTeX Rendering Assertions', async ({ page }) => {
-    const landingPath = `file://${path.resolve(__dirname, 'index.html')}`;
-    await page.goto(landingPath);
+    await page.goto('http://localhost:8000/index.html');
     await page.waitForLoadState('networkidle');
 
     // 1. Strict element presence assertion
     const katexCards = page.locator('.katex-card');
-    await expect(katexCards).toHaveCount(1);
+    await expect(katexCards).toHaveCount(3);
 
     // 2. Assert display equations render exactly 3 formula blocks
     const displayEqs = page.locator('.katex-display');
@@ -29,8 +28,7 @@ test.describe('Strict Mathematical & Graph Interactive Verification Suite', () =
   });
 
   test('Strict Interactive Graph Axes & Dynamic Slider Assertions', async ({ page }) => {
-    const dashboardPath = `file://${path.resolve(__dirname, 'dashboard/index.html')}#/integrity/telemetry`;
-    await page.goto(dashboardPath);
+    await page.goto('http://localhost:8000/dashboard/index.html#/integrity/telemetry');
     await page.waitForLoadState('networkidle');
 
     const graphContainer = page.locator('text=Interactive AIS Mathematical Simulator');

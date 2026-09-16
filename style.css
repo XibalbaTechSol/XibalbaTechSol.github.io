@@ -513,6 +513,17 @@ nav.scrolled { background: var(--bg-nav-scrolled); border-bottom-color: var(--bo
 /* 3-Column Proof Grid (Solutions) */
 .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
 
+.cortex-card-logo {
+    display: block;
+    width: min(220px, 100%);
+    height: auto;
+    max-height: 112px;
+    object-fit: contain;
+    object-position: left center;
+    margin-bottom: 1.25rem;
+}
+
+
 /* Card & Mockup Components (with Gradient Borders) */
 .card, .bento-card, .terminal-window, .browser-mockup, .compare-table-wrapper {
     position: relative;

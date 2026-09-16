@@ -1,11 +1,10 @@
-import { test, expect } from '@playwright.test';
+import { test, expect } from '@playwright/test';
 import path from 'path';
 
 test.describe('KaTeX Math & Interactive AIS Graph Playwright Validation', () => {
   
   test('verify KaTeX rendering on landing page', async ({ page }) => {
-    const landingPath = `file://${path.join(__dirname, '../index.html')}`;
-    await page.goto(landingPath);
+    await page.goto('http://localhost:8000/index.html');
     await page.waitForLoadState('networkidle');
 
     // Check KaTeX elements rendered by auto-render script
@@ -20,8 +19,7 @@ test.describe('KaTeX Math & Interactive AIS Graph Playwright Validation', () => 
   });
 
   test('verify interactive AIS graph in dashboard', async ({ page }) => {
-    const dashboardPath = `file://${path.join(__dirname, '../dashboard/index.html')}`;
-    await page.goto(dashboardPath);
+    await page.goto('http://localhost:8000/dashboard/index.html');
     await page.waitForLoadState('networkidle');
 
     // Wait for interactive graph container
