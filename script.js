@@ -103,7 +103,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (isHidden) {
                 techPanel.removeAttribute("hidden");
                 techToggle.setAttribute("aria-expanded", "true");
-                techToggle.querySelector(".tech-toggle-label").textContent = "Hide Technical Deep-Dive";
+                techToggle.querySelector(".tech-toggle-label").textContent = "Close the Technical Deep-Dive";
                 techToggle.querySelector(".tech-toggle-arrow").textContent = "↑";
                 if (!techVizInitialized) {
                     techVizInitialized = true;
@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
             } else {
                 techPanel.setAttribute("hidden", "");
                 techToggle.setAttribute("aria-expanded", "false");
-                techToggle.querySelector(".tech-toggle-label").textContent = "Show Technical Deep-Dive";
+                techToggle.querySelector(".tech-toggle-label").textContent = "Open the Technical Deep-Dive";
                 techToggle.querySelector(".tech-toggle-arrow").textContent = "↓";
             }
         });

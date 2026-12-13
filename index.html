@@ -4,7 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xibalba Solutions | AI Agent Security &amp; Trust Engineering</title>
+    <link rel="canonical" href="https://xibalbasolutions.com/">
     <meta name="description" content="Xibalba Solutions builds security and trust infrastructure for AI agents — runtime protection, verifiable execution, and durable memory. Get in touch to talk about your project.">
+    <meta property="og:title" content="Xibalba Solutions | AI Agent Security &amp; Trust Engineering">
+    <meta property="og:description" content="Security, memory, and proof infrastructure for autonomous AI agents. Shield, Super-Cortex, Integrity Core, and Personal Care Agency OS pilot programs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://xibalbasolutions.com/">
     <link rel="icon" type="image/png" href="XibalbaSolutionsLogo.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
@@ -16,33 +21,22 @@
 <body>
     <nav>
         <div class="nav-container">
-            <a href="#" class="logo" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none;">
-                <img src="XibalbaSolutionsLogo.png" alt="Xibalba Solutions Logo" style="height: 48px; width: auto;">
+            <a href="#" class="logo" aria-label="Xibalba Solutions home">
+                <img src="XibalbaSolutionsLogo.png" alt="" class="logo-mark">
+                <span class="logo-text">Xibalba <strong>Solutions</strong></span>
             </a>
-            <div class="nav-links" style="display: flex; gap: 2.5rem; align-items: center; margin: 0 auto;">
+            <div class="nav-links">
                 <a href="#value-prop">Products</a>
                 <a href="#architecture">Architecture</a>
+                <a href="#projects">Projects</a>
+                <a href="#pilots">Pilots</a>
+                <a href="#developers">Developers</a>
                 <a href="#about">About</a>
                 <a href="#faq">FAQ</a>
-                <a href="#contact">Let's Talk</a>
             </div>
-            <div style="display: flex; align-items: center; gap: 1rem;">
-                <a href="#contact" style="
-                    display: inline-flex; align-items: center; gap: 0.5rem;
-                    padding: 0.6rem 1.4rem;
-                    background: var(--color-brand-primary);
-                    color: #fff;
-                    border-radius: 8px;
-                    font-weight: 700;
-                    font-size: 0.85rem;
-                    text-decoration: none;
-                    letter-spacing: 0.03em;
-                    transition: var(--t-fast);
-                    box-shadow: 0 4px 14px rgba(59,130,246,0.35);
-                " onmouseover="this.style.background='#2563EB'" onmouseout="this.style.background='var(--color-brand-primary)'">
-                    Let's Talk &rarr;
-                </a>
-                <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false" aria-haspopup="true" style="margin-left: 0;">
+            <div class="nav-actions">
+                <a href="#pilots" class="nav-cta">Apply for a Pilot</a>
+                <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false" aria-haspopup="true">
                     <span></span><span></span><span></span>
                 </button>
             </div>
@@ -52,11 +46,11 @@
 
     <header class="hero">
         <div class="hero-content animate-in">
-            <img src="XibalbaSolutionsLogo.png" alt="Xibalba Solutions Logo" class="hero-logo">
+            <p class="hero-eyebrow">Xibalba Solutions LLC &middot; Wisconsin</p>
             <h1 class="hero-title">Security &amp; Trust Infrastructure<br>for AI Agents.<br><span class="gradient-text">Deploy With Confidence.</span></h1>
 
             <p class="hero-subtitle">
-                We build the systems that let you put AI agents into production safely — runtime protection, verifiable execution, and durable memory. Stop building trust infrastructure from scratch.
+                We build the systems that let you put AI agents to work with boundaries you can enforce and evidence you can verify — runtime protection, verifiable execution, and durable memory. Stop building trust infrastructure from scratch.
             </p>
 
             <div class="terminal-window">
@@ -66,21 +60,28 @@
                         <span style="background: #FFBD2E;"></span>
                         <span style="background: #27C93F;"></span>
                     </div>
-                    <div class="terminal-title">shield.py</div>
+                    <div class="terminal-title">integrity &mdash; signed receipt</div>
                 </div>
                 <div class="terminal-body">
-                    <div class="typewriter-line line-1"><span style="color: #F472B6;">from</span> xibalba <span style="color: #F472B6;">import</span> Shield</div>
+                    <div class="typewriter-line line-1"><span class="term-prompt">$</span> integrity hooks install</div>
                     <div class="typewriter-line line-2" style="opacity: 0;">.</div>
-                    <div class="typewriter-line line-3"><span style="color: #94A3B8;"># Wrap any agent with runtime protection</span></div>
-                    <div class="typewriter-line line-4">agent = Shield.<span style="color: #7DD3FC;">protect</span>(my_agent, policy=<span style="color: #A7F3D0;">"default"</span>)</div>
-                    <div class="typewriter-line line-5">agent.run()<span class="cursor-blink">_</span></div>
+                    <div class="typewriter-line line-3"><span class="term-comment"># every governed tool call is decided by a signed policy pack</span></div>
+                    <div class="typewriter-line line-4"><span class="term-prompt">$</span> shield gate &mdash; <span class="term-ok">permit</span> &middot; pack <span class="term-str">wi-medicaid-personal-care</span></div>
+                    <div class="typewriter-line line-5"><span class="term-comment"># receipt signed, hash-chained, verifiable offline</span><span class="cursor-blink">_</span></div>
                 </div>
             </div>
 
             <div class="hero-badges">
-                <a href="#contact" class="btn btn-primary-glow" style="text-decoration: none;">Let's Talk &rarr;</a>
-                <a href="#value-prop" class="btn-secondary-glass" style="text-decoration: none;">See Our Work &rarr;</a>
+                <a href="#pilots" class="btn btn-primary-glow" style="text-decoration: none;">Apply for a Pilot &rarr;</a>
+                <a href="#developers" class="btn-secondary-glass" style="text-decoration: none;">Build With Integrity &rarr;</a>
             </div>
+
+            <dl class="hero-proof">
+                <div><dt>Open source</dt><dd>MIT &middot; built in public</dd></div>
+                <div><dt>Local-first</dt><dd>Enforcement survives outages</dd></div>
+                <div><dt>Evidence</dt><dd>Signed, offline-verifiable receipts</dd></div>
+                <div><dt>Readiness</dt><dd>Stated plainly, no silent mocks</dd></div>
+            </dl>
 
             <div class="integration-badges" style="margin-top: 3.5rem; display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; opacity: 0.7;">
                 <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--text-muted); font-weight: 700; width: 100%; display: block; margin-bottom: -0.5rem;">Unified Product Suite</span>
@@ -88,7 +89,7 @@
                 <span class="int-badge" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); border: 1px solid var(--border-main); padding: 0.35rem 0.85rem; border-radius: 4px; background: rgba(0,0,0,0.15);">Integrity Core</span>
                 <span class="int-badge" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); border: 1px solid var(--border-main); padding: 0.35rem 0.85rem; border-radius: 4px; background: rgba(0,0,0,0.15);">Super-Cortex</span>
                 <span class="int-badge" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); border: 1px solid var(--border-main); padding: 0.35rem 0.85rem; border-radius: 4px; background: rgba(0,0,0,0.15);">Integrity Console</span>
-                <span class="int-badge" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); border: 1px solid var(--border-main); padding: 0.35rem 0.85rem; border-radius: 4px; background: rgba(0,0,0,0.15);">PCA OS (Nurse Rachel)</span>
+                <span class="int-badge" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); border: 1px solid var(--border-main); padding: 0.35rem 0.85rem; border-radius: 4px; background: rgba(0,0,0,0.15);">Personal Care Agency OS</span>
             </div>
         </div>
     </header>
@@ -106,7 +107,7 @@
         <div class="text-center" style="max-width: 800px; margin: 0 auto 3rem;">
             <span class="meta-label">The Autonomous Systems Suite</span>
             <h2>Unified Product Suite: Security, Trust &amp; Verifiable Autonomy</h2>
-            <p class="section-desc">Xibalba Solutions designs and ships an integrated, full-stack trust ecosystem for autonomous agents &mdash; from endpoint kernel defense and on-chain verification, to cryptographic graph memory, verifiable glass-cockpit operations, and vertical enterprise agency execution. Real, working software running in production.</p>
+            <p class="section-desc">Xibalba Solutions designs and ships an integrated, full-stack trust ecosystem for autonomous agents &mdash; from endpoint kernel defense and on-chain verification, to cryptographic graph memory, verifiable glass-cockpit operations, and vertical enterprise agency execution. Real, working software built in public &mdash; with readiness stated plainly below, because a trust product should model the honesty it sells.</p>
         </div>
 
         <div class="grid-3" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
@@ -190,12 +191,12 @@
                 </div>
             </div>
 
-            <!-- 5. PCA OS / Nurse Rachel -->
+            <!-- 5. Personal Care Agency OS -->
             <div class="card" style="border-top: 4px solid #EC4899; display: flex; flex-direction: column;">
                 <span class="card-icon">
                     <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
                 </span>
-                <h3 class="card-title">PCA OS (Nurse Rachel)</h3>
+                <h3 class="card-title">Personal Care Agency OS</h3>
                 <p style="color: #EC4899; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Autonomous Agency Operating System</p>
                 <p style="flex-grow: 1; color: var(--text-secondary); line-height: 1.6;">
                     The flagship enterprise AI platform for Medicaid Long-Term Care (LTC) Personal Care Agencies. Unifies 21st Century Cures Act § 12006 Sandata Alternate EVV v3.4, clinical EHR, CRM intake funnels, 60-day RN supervisory clock tracking, dual-channel cloud eFax, and automated Prior Authorization (PA) under closed-loop AIS control.
@@ -206,32 +207,33 @@
                     <span style="font-size: 0.75rem; font-family: var(--font-mono); background: rgba(236,72,153,0.1); color: #EC4899; padding: 0.2rem 0.5rem; border-radius: 4px;">HIPAA EHR</span>
                 </div>
                 <div style="margin-top: 1.5rem;">
-                    <a href="https://github.com/XibalbaTechSol/personal-care-agency-os" target="_blank" style="color: #EC4899; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View PCA OS on GitHub &rarr;</a>
+                    <a href="#contact" style="color: #EC4899; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">Request Personal Care Agency OS access &rarr;</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Product Screenshot -->
-        <div style="margin-top: 4rem; text-align: center;">
-            <h3 class="section-subtitle">Xibalba Shield in Action</h3>
-            <div class="browser-mockup">
-                <div class="browser-header">
-                    <div class="browser-dots">
-                        <span></span><span></span><span></span>
-                    </div>
-                    <div class="browser-url">app.xibalba.com/shield</div>
-                </div>
-                <img src="dashboard.png" alt="Xibalba Shield Dashboard">
             </div>
         </div>
     </section>
 
-    <!-- Technical Deep-Dive Toggle -->
-    <section class="container animate-in" style="text-align: center; padding-top: 0;">
-        <button id="techDetailsToggle" aria-expanded="false" aria-controls="techDetailsPanel" class="btn-outline" style="cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem;">
-            <span class="tech-toggle-label">Show Technical Deep-Dive</span>
-            <span class="tech-toggle-arrow">&darr;</span>
-        </button>
+    <!-- Technical Deep-Dive introduction -->
+    <section id="deep-dive" class="deepdive-intro">
+        <div class="container animate-in">
+            <div class="deepdive-head">
+                <span class="meta-label">Under the Hood</span>
+                <h2>The Integrity Protocol, in Depth</h2>
+                <p class="section-desc">Everything above is the buyer&rsquo;s view. This is the engineer&rsquo;s and auditor&rsquo;s view: how identity, policy, enforcement, evidence, and feedback actually fit together &mdash; the validation lifecycle, the architecture, and the mathematics underneath the Autonomous Integrity Score. It&rsquo;s collapsed so the page stays readable; open it when you want to check our work.</p>
+            </div>
+            <div class="deepdive-grid">
+                <div class="deepdive-card"><span class="deepdive-num">01</span><h3>Validation Lifecycle</h3><p>Establish &amp; anchor identity and memory, gate every action before execution, settle evidence, and observe continuously.</p></div>
+                <div class="deepdive-card"><span class="deepdive-num">02</span><h3>Architecture</h3><p>One authority per job &mdash; identity, rules, enforcement, evidence, feedback, access &mdash; with local-first operation when hosted services are unavailable.</p></div>
+                <div class="deepdive-card"><span class="deepdive-num">03</span><h3>The Mathematics</h3><p>AIS as a reward function, Behavioral Commitment Chains, Sparse Merkle state, and the graph geometry behind Super-Cortex.</p></div>
+            </div>
+            <div class="deepdive-actions">
+                <button id="techDetailsToggle" aria-expanded="false" aria-controls="techDetailsPanel" class="btn btn-primary-glow deepdive-toggle">
+                    <span class="tech-toggle-label">Open the Technical Deep-Dive</span>
+                    <span class="tech-toggle-arrow" aria-hidden="true">&darr;</span>
+                </button>
+                <span class="deepdive-links"><a class="deepdive-spec" href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener">Browse the Integrity Protocol Wiki &rarr;</a><a class="deepdive-spec" href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener">Read the specification &rarr;</a></span>
+            </div>
+        </div>
     </section>
 
     <div id="techDetailsPanel" hidden>
@@ -816,6 +818,38 @@ allow_intent {
                 </div>
             </div>
 
+
+                <!-- Subsection: AIS as reward function -->
+                <div style="margin-bottom: 4rem;">
+                    <h3 style="border-bottom: 1px solid var(--border-main); padding-bottom: 0.75rem; margin-bottom: 2rem; font-size: 1.5rem; letter-spacing: 0.02em;">III. AIS as the Agent&rsquo;s Reward Function</h3>
+                    <div class="split" style="gap: 2.5rem; align-items: start;">
+                        <div>
+                            <p style="color: var(--text-secondary); line-height: 1.75;">
+                                A score that only punishes is a fence. AIS is designed as a <strong>native reward function</strong>: the signal an agent optimizes alongside its task, so that staying trustworthy is not a constraint on success but a component of it. The agent&rsquo;s total reward couples task performance to integrity with a single tunable weight:
+                            </p>
+                            <div style="background: rgba(0,0,0,0.3); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-subtle); margin: 1.5rem 0; text-align: center;">
+                                <div style="font-size: 1.2rem; font-family: var(--font-mono); color: var(--color-brand-primary);">
+                                    $$R_{\text{total}} = R_{\text{task}} + \lambda \cdot \text{AIS}$$
+                                </div>
+                            </div>
+                            <p style="color: var(--text-secondary); line-height: 1.75;">
+                                $\lambda$ is the operator&rsquo;s dial. At $\lambda = 0$ the agent is a pure task optimizer and integrity is only enforced after the fact. As $\lambda$ rises, trajectories that preserve behavioral stability, grounding, sacrifice, and compliance become worth more than faster or cheaper trajectories that erode them &mdash; the agent <em>prefers</em> the trustworthy path before any gate has to stop it.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--color-brand-secondary); margin-top: 0; margin-bottom: 1rem; font-size: 1.15rem;">The Geometric Reading</h4>
+                            <p style="color: var(--text-secondary); line-height: 1.75;">
+                                Because AIS is a weighted geometric product, it is literally a <strong>volume in the four-axis trust space</strong> above: each action moves the agent&rsquo;s point $\mathbf{v} \in \mathbb{R}^4$, and the reward is the volume that point spans. That geometry is the anti-gaming property &mdash; an additive score lets an agent trade one axis against another, but a volume collapses toward zero when <em>any</em> axis does. There is no direction in trust space along which an agent can run away from compliance and keep its reward.
+                            </p>
+                            <p style="color: var(--text-secondary); line-height: 1.75;">
+                                Hard limits and soft incentives stay separate. Shield and BCC policy packs are the walls: permit, deny, escalate. AIS is the gradient inside those walls, fed back from signed telemetry through the Oracle, so access, limits, and autonomy expand as the agent earns volume and contract when it spends it. Local AIS is self-reported feedback; the authoritative score is re-derived server-side from signed evidence, never taken on the agent&rsquo;s word.
+                            </p>
+                            <p style="color: var(--text-secondary); line-height: 1.75;">
+                                Go deeper in the wiki: <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/ais.md" target="_blank" rel="noopener">AIS</a> &middot; <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/bcc.md" target="_blank" rel="noopener">Behavioral Commitment Chains</a> &middot; <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/did.md" target="_blank" rel="noopener">did:integrity</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
             <div style="margin-top: 4rem;">
                 <h3 style="margin-bottom: 1.5rem;">Verification &amp; Compliance Mapping</h3>
                 <div class="compliance-table">
@@ -895,7 +929,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
 
             <!-- CTA Buttons -->
             <div class="text-center" style="margin-top: 4rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                <a href="https://github.com/XibalbaTechSol/integrity-core/blob/master/spec/integrity-protocol-v0.4.md" target="_blank" class="btn">Read the Protocol Spec &rarr;</a>
+                <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" class="btn">Read the Protocol Spec &rarr;</a>
                 <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" class="btn-outline">View Docs on GitHub &rarr;</a>
             </div>
         </div>
@@ -945,10 +979,78 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     <div class="terminal-body">
                         <p>> I'm a systems architect obsessed with guaranteeing trust and security in autonomous systems.</p>
                         <p>> I watched the AI agent space explode: agents that can reason, plan, and use tools. But I kept seeing the same gap. These agents can <code class="glow-code">think</code>, but nobody could <code class="glow-code">prove</code> they were operating safely. No visibility into what they're doing, no durable memory, no way to show they stayed inside the rules.</p>
-                        <p>> I founded Xibalba Solutions to close that gap with a unified 5-product trust suite: <code class="glow-code">Xibalba Shield</code> protects agents at the host and network kernel boundary, <code class="glow-code">Integrity Core</code> provides mathematical proof and on-chain settlement, <code class="glow-code">Super-Cortex</code> gives agents durable neuro-symbolic graph memory, <code class="glow-code">Integrity Console</code> provides the glass-cockpit operator interface, and <code class="glow-code">PCA OS (Nurse Rachel)</code> executes autonomous Medicaid healthcare operations under provable regulatory compliance.</p>
+                        <p>> I founded Xibalba Solutions to close that gap with a unified 5-product trust suite: <code class="glow-code">Xibalba Shield</code> protects agents at the host and network kernel boundary, <code class="glow-code">Integrity Core</code> provides mathematical proof and on-chain settlement, <code class="glow-code">Super-Cortex</code> gives agents durable neuro-symbolic graph memory, <code class="glow-code">Integrity Console</code> provides the glass-cockpit operator interface, and <code class="glow-code">Personal Care Agency OS</code> executes autonomous Medicaid healthcare operations under provable regulatory compliance.</p>
                         <p class="cursor-blink">_</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Xibalba Solutions + project directory -->
+    <section id="projects" style="background: var(--bg-body); border-top: 1px solid var(--border-main);">
+        <div class="container animate-in">
+            <span class="meta-label">About Xibalba Solutions</span>
+            <h2>Security, Memory, and Proof for Autonomous Agents</h2>
+            <p class="section-desc" style="max-width: 900px;">Xibalba Solutions LLC is a Wisconsin software company founded by Jacob Vickers. We build security, memory, and proof infrastructure for autonomous AI agents: systems that constrain what an agent may do, remember what it learned with provenance, and produce evidence an auditor can verify. Our work is organized around the Integrity Protocol &mdash; Integrity Core for identity, scoring, and signed receipts; Super-Cortex for governed agent memory; Xibalba Shield for local enforcement; Integrity Console for operators and auditors; and Personal Care Agency OS, our Medicaid personal-care pilot, where the same controls meet a regulated real-world workflow. We are early-stage and building in public: the code is on GitHub, the status docs state plainly what is production-ready and what is still testnet, and we work with design partners who need agents they can actually prove are safe.</p>
+            <p style="margin: 1.5rem 0 2.5rem;"><a href="https://github.com/XibalbaTechSol" target="_blank" rel="noopener">All Xibalba Solutions projects on GitHub &rarr;</a> &middot; <a href="mailto:jacob@xibalbasolutions.com">jacob@xibalbasolutions.com</a> &middot; Wisconsin, United States</p>
+            <h3>Our Projects</h3>
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.5rem; margin-top:1.5rem;">
+            <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Integrity Core</h3><p style="margin:0 0 1rem; line-height:1.6;">The Integrity Protocol trust substrate: agent identity (did:integrity), Autonomous Integrity Score (AIS), signed policy packs and receipts, and Merkle anchoring on Base.</p><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/integrity-core &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Super-Cortex</h3><p style="margin:0 0 1rem; line-height:1.6;">Provenance-aware graph memory for AI agents: bitemporal knowledge graph, verbatim-source memories, contradiction handling, and an MCP server.</p><a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/super-cortex &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Xibalba Shield</h3><p style="margin:0 0 1rem; line-height:1.6;">Agent-aware endpoint security and response governance: local policy enforcement, containment, and tamper-evident signed evidence.</p><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/xibalba-shield &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Integrity Console</h3><p style="margin:0 0 1rem; line-height:1.6;">The operator and auditor window for agent fleets: approvals, AIS, graph trajectories, and Merkle verification.</p><a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/integrity-console &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Personal Care Agency OS</h3><p style="margin:0 0 1rem; line-height:1.6;">Our flagship regulated-industry pilot for Wisconsin Medicaid personal care agencies: EVV, RN supervision, prior authorization, and billing safeguards under Integrity policy packs. Currently a private pilot.</p><a href="#contact" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">Request Personal Care Agency OS access &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Cortex Cindy</h3><p style="margin:0 0 1rem; line-height:1.6;">Xibalba Cortex memory tools and verifiable conversation, file, and activity capture.</p><a href="https://github.com/XibalbaTechSol/cortex-cindy" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/cortex-cindy &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Xibalba Solutions Site</h3><p style="margin:0 0 1rem; line-height:1.6;">The multi-page Xibalba Solutions site: Navigational AI, the AIS reward function, and the product pillars.</p><a href="https://github.com/XibalbaTechSol/xibalba-solutions-site" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/xibalba-solutions-site &rarr;</a></div>
+<div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">XibalbaTechSol.github.io</h3><p style="margin:0 0 1rem; line-height:1.6;">The client-facing Xibalba Solutions landing page for AI agent security and trust engineering.</p><a href="https://github.com/XibalbaTechSol/XibalbaTechSol.github.io" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/XibalbaTechSol.github.io &rarr;</a></div>
+            </div>
+            <p style="margin-top:2rem; color:var(--text-muted);">Live surfaces: <a href="https://xibalba-shield.onrender.com" target="_blank" rel="noopener">Xibalba Shield</a> &middot; <a href="https://cortex-managed-pilot.onrender.com" target="_blank" rel="noopener">Super-Cortex managed pilot</a> &middot; <a href="https://integrity-console-test.onrender.com" target="_blank" rel="noopener">Integrity Console</a></p>
+        </div>
+    </section>
+
+
+    <!-- Pilot programs -->
+    <section id="pilots" style="background: var(--bg-surface); border-top: 1px solid var(--border-main);">
+        <div class="container animate-in">
+            <span class="meta-label">Design-Partner Pilots</span>
+            <h2>Pilot Programs: Prove It on Your Own Agents</h2>
+            <p class="section-desc" style="max-width:900px;">We are selecting a small cohort of design partners. Every pilot is scoped, time-boxed, and ends with evidence you keep: signed receipts, a policy pack tuned to your workflow, and a written readiness report that says what is proven, what is not, and what production would require. Local-first by design &mdash; Shield keeps enforcing and Cortex keeps remembering even if hosted services or the chain are unavailable. No silent mocks, ever: if a capability is testnet or planned, we say so before you depend on it.</p>
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:1.5rem; margin-top:2rem;">
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>Shield Pilot &mdash; Govern an Agent Fleet</h3><p style="flex-grow:1; line-height:1.6;"><strong>For:</strong> teams running coding agents, SOAR, or MCP tools on real machines. <strong>We deploy</strong> Xibalba Shield in shadow mode first, measure what your agents actually attempt, then switch on enforce with signed policy packs and approval queues. <strong>You get:</strong> per-device gated-decision metrics, tamper-evident receipts for every governed tool call, and an EDR response-governance layer that proves who authorized each action.</p><a href="#contact" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Apply for a Shield pilot &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>Cortex Pilot &mdash; Memory With Provenance</h3><p style="flex-grow:1; line-height:1.6;"><strong>For:</strong> teams whose agents forget, contradict themselves, or promote guesses into facts. <strong>We connect</strong> Super-Cortex as an MCP memory server to the agents you already run; every memory must quote its source verbatim or it is rejected, contradictions invalidate old facts instead of overwriting history, and the 3D Studio shows the graph your agents are navigating. <strong>You get:</strong> a governed memory store with audit export and retrieval evidence. Managed plans start free; Pro is $29/month and Team is $149/month.</p><a href="#contact" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Apply for a Cortex pilot &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>Personal Care Agency OS Pilot &mdash; Medicaid Personal Care</h3><p style="flex-grow:1; line-height:1.6;"><strong>For:</strong> Wisconsin Medicaid personal care agencies. <strong>Personal Care Agency OS</strong> applies Integrity policy packs to the workflows that get agencies in trouble: EVV completeness and geofence, 60-day RN supervisory visits, hospital holds, prior-authorization unit caps, and signed plans of care &mdash; blocking a bad claim before it is billed, with a signed reason code an auditor can check. <strong>You get:</strong> a compliance control layer over intake, scheduling, and billing, piloted on synthetic data first.</p><a href="#contact" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Apply for a Personal Care Agency OS pilot &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>Integrity SDK Design Partner</h3><p style="flex-grow:1; line-height:1.6;"><strong>For:</strong> agent-framework and platform builders. <strong>We integrate</strong> the Integrity SDK and CLI with your runtime: <code>did:integrity</code> identity, signed packs, chained receipts, offline verification, AIS feedback, and the adapter conformance kit for third-party regulation packs. <strong>You get:</strong> portable, independently verifiable evidence your customers can check without trusting either of us &mdash; and a direct line to the protocol's author while the spec is still young.</p><a href="#contact" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Become a design partner &rarr;</a></div>
+            </div>
+            <div style="margin-top:2.5rem; border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;">
+                <h3>How a Pilot Runs</h3>
+                <ol style="line-height:1.8; margin:0; padding-left:1.25rem;">
+                    <li><strong>Scope (week 0):</strong> one workflow, one agent fleet or agency process, synthetic or shadow data first, success criteria in writing.</li>
+                    <li><strong>Deploy in shadow:</strong> measure real decisions and memories before anything is blocked or billed.</li>
+                    <li><strong>Enforce with evidence:</strong> signed policy packs, approval queues, receipts you can verify offline.</li>
+                    <li><strong>Readiness report:</strong> what is proven, what is testnet or planned, data retention/export/teardown, and the production path with pricing.</li>
+                </ol>
+                <p style="margin-top:1rem;">Pilots are paid, scoped engagements &mdash; that is how a small team gives design partners direct architectural attention instead of a support queue. Tell us about your agents and your compliance or memory problem, and we will reply with a scoped proposal or an honest &ldquo;not yet.&rdquo;</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developers -->
+    <section id="developers" style="background: var(--bg-body); border-top: 1px solid var(--border-main);">
+        <div class="container animate-in">
+            <span class="meta-label">For Developers</span>
+            <h2>Build With the Integrity Protocol</h2>
+            <p class="section-desc" style="max-width:900px;">The protocol is open source (MIT) and specified in the open. The six jobs are identity, rules, enforcement, evidence, feedback, and access &mdash; each with one authority, so you can adopt a piece without adopting everything: signed packs and receipts from the SDK, local enforcement from Shield, governed memory from Cortex, and optional Base anchoring when you want public proof. Anchoring and hosted services are evidence enhancements, never runtime dependencies.</p>
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:1.5rem; margin-top:2rem;">
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>1. Give an Agent an Identity</h3><p style="flex-grow:1; line-height:1.6;">Clone <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener">integrity-core</a>, install the CLI (<code>cd integrity-cli &amp;&amp; uv venv .venv &amp;&amp; uv pip install -e ".[dev]"</code>), then <code>integrity identity new</code> and <code>integrity register</code> &mdash; gas-free, off-chain, proof-of-possession registration with the Oracle. In Python, <code>integrity_sdk.integrity.auto()</code> gives an agent a persistent local identity and redacted, append-only telemetry in one line.</p><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/integrity-cli/README.md" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">CLI quickstart &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>2. Gate Tool Calls, Keep Receipts</h3><p style="flex-grow:1; line-height:1.6;">Install the Claude Code hooks (<code>integrity hooks install</code>) or run the Shield gate daemon: every governed tool call is decided by a signed policy pack &mdash; permit, deny, or escalate &mdash; and written as a signed, hash-chained receipt you can verify offline. Missing or malformed decisions deny. Start in shadow mode, read what would have been blocked, then enforce.</p><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Shield on GitHub &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>3. Add Governed Memory via MCP</h3><p style="flex-grow:1; line-height:1.6;">Clone <a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener">super-cortex</a>, run <code>uv run super-cortex doctor</code>, and register it as an MCP server in Claude Code, Cursor, or your own runtime. Your existing agent does extraction with its own model &mdash; so it costs nothing extra &mdash; and memories without a verbatim source quote are rejected.</p><a href="https://github.com/XibalbaTechSol/super-cortex#mcp-server-configuration" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">MCP configuration &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>4. Write a Pack or Adapter</h3><p style="flex-grow:1; line-height:1.6;">Regulation and control packs are deterministic, signed bundles evaluated by Shield/BCC &mdash; the Wisconsin Medicaid pack in Shield is a worked example. Third-party adapters build against the SDK conformance kit with declared capabilities and no authority to override a deny, sign receipts, or bypass tenant boundaries.</p><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Read the specification &rarr;</a></div>
+            </div>
+            <div style="margin-top:2.5rem; border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;">
+                <h3>Readiness, Stated Plainly</h3>
+                <p style="line-height:1.7;">Integrity Core is a strong <strong>testnet prototype</strong> today: identity, packs, receipts, hooks, the Oracle/AIS loop, and Base Sepolia anchoring are built and tested; mainnet deployment, multi-operator trust, and full SaaS tenancy/billing are in progress, and the repos track every gap in the open. Shield and Cortex run locally and independently right now, which is exactly what pilots are for. Start with the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener">Integrity Protocol Wiki</a>, the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/STATUS.md" target="_blank" rel="noopener">ecosystem status</a>, the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/WHITEPAPER.md" target="_blank" rel="noopener">whitepaper</a>, and the code &mdash; then come build with us. Issues and pull requests are welcome in every repository.</p>
             </div>
         </div>
     </section>
@@ -1003,7 +1105,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     </button>
                     <div class="faq-content">
                         <div class="faq-content-inner">
-                            <p>We design and build security and trust infrastructure for AI agents across five integrated products: host/network runtime protection and A2A firewalling (Xibalba Shield), cryptographic verification and on-chain reputation settlement (Integrity Core), persistent neuro-symbolic graph memory (Super-Cortex), verifiable glass-cockpit fleet monitoring (Integrity Console), and autonomous vertical enterprise agency systems for Medicaid LTC (PCA OS / Nurse Rachel). We work with teams deploying autonomous AI agents into high-stakes, regulated environments that require provable trust.</p>
+                            <p>We design and build security and trust infrastructure for AI agents across five integrated products: host/network runtime protection and A2A firewalling (Xibalba Shield), cryptographic verification and on-chain reputation settlement (Integrity Core), persistent neuro-symbolic graph memory (Super-Cortex), verifiable glass-cockpit fleet monitoring (Integrity Console), and autonomous vertical enterprise agency systems for Medicaid LTC (Personal Care Agency OS). We work with teams deploying autonomous AI agents into high-stakes, regulated environments that require provable trust.</p>
                         </div>
                     </div>
                 </div>
@@ -1027,7 +1129,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     </button>
                     <div class="faq-content">
                         <div class="faq-content-inner">
-                            <p>We'll talk through what your agents currently do (or what you're planning to build), where the trust, compliance, or security gaps are, and how Xibalba Shield, Integrity Core, Super-Cortex, Integrity Console, or PCA OS can fit your architecture. No pitch deck, no pressure &mdash; just a straightforward conversation about your operational goals and whether we're a good fit to help.</p>
+                            <p>We'll talk through what your agents currently do (or what you're planning to build), where the trust, compliance, or security gaps are, and how Xibalba Shield, Integrity Core, Super-Cortex, Integrity Console, or Personal Care Agency OS can fit your architecture. No pitch deck, no pressure &mdash; just a straightforward conversation about your operational goals and whether we're a good fit to help.</p>
                         </div>
                     </div>
                 </div>
@@ -1051,7 +1153,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     </button>
                     <div class="faq-content">
                         <div class="faq-content-inner">
-                            <p>Yes &mdash; Xibalba Shield, Integrity Core, Super-Cortex, Integrity Console, and PCA OS are all real, working software, and you can browse the code directly across our GitHub repositories. See the "Products" section above for direct links to each repository.</p>
+                            <p>Yes &mdash; Xibalba Shield, Integrity Core, Super-Cortex, Integrity Console, and Personal Care Agency OS are all real, working software, and you can browse the code directly across our GitHub repositories. See the "Products" section above for direct links to each repository.</p>
                         </div>
                     </div>
                 </div>
@@ -1099,7 +1201,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     </button>
                     <div class="faq-content">
                         <div class="faq-content-inner">
-                            <p>Because you get direct access to the systems architects building it, not an offshore support queue. Being early means our roadmap is responsive to real-world edge cases &mdash; your actual production needs can shape how Shield, Integrity Core, Super-Cortex, Console, and PCA OS evolve, and design partners receive priority engineering attention that won't be available once we reach capacity. The repositories are public on GitHub so you can audit the engineering and cryptographic rigor directly.</p>
+                            <p>Because you get direct access to the systems architects building it, not an offshore support queue. Being early means our roadmap is responsive to real-world edge cases &mdash; your actual production needs can shape how Shield, Integrity Core, Super-Cortex, Console, and Personal Care Agency OS evolve, and design partners receive priority engineering attention that won't be available once we reach capacity. The repositories are public on GitHub so you can audit the engineering and cryptographic rigor directly.</p>
                         </div>
                     </div>
                 </div>
@@ -1132,7 +1234,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     <span class="meta-label">Become a Design Partner</span>
                     <h2 style="font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; margin-bottom: 1.5rem;">Let's Build This<br><span style="color: var(--color-brand-primary);">Together</span></h2>
                     <p style="color: var(--text-secondary); line-height: 1.7; font-size: 1.1rem; margin-bottom: 2.5rem;">
-                        We're selecting a small cohort of design partners to deploy our unified trust suite &mdash; Shield, Integrity Core, Super-Cortex, Integrity Console, and PCA OS &mdash; across real production workflows. Tell us about your autonomous agents and your security, compliance, or memory requirements &mdash; design partners receive direct architectural co-design and priority onboarding.
+                        We're selecting a small cohort of design partners to deploy our unified trust suite &mdash; Shield, Integrity Core, Super-Cortex, Integrity Console, and Personal Care Agency OS &mdash; across real workflows. Tell us about your autonomous agents and your security, compliance, or memory requirements &mdash; design partners receive direct architectural co-design and priority onboarding.
                     </p>
                     <div style="display: flex; gap: 1rem; align-items: center;">
                         <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-brand-primary-dim); display: flex; align-items: center; justify-content: center; color: var(--color-brand-primary); border: 1px solid var(--border-accent);">
@@ -1140,7 +1242,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                         </div>
                         <div>
                             <p style="margin: 0; color: var(--text-secondary); font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em;">Fill Out the Form</p>
-                            <span style="color: var(--text-primary); font-weight: 600; font-size: 1.1rem;">We'll reply within 1-2 business days</span>
+                            <span style="color: var(--text-primary); font-weight: 600; font-size: 1.1rem;"><a href="mailto:jacob@xibalbasolutions.com">jacob@xibalbasolutions.com</a> &middot; we reply within 1&ndash;2 business days</span>
                         </div>
                     </div>
                 </div>
@@ -1148,7 +1250,16 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                 <!-- Right Side: Form Card -->
                 <div style="background: var(--bg-card); border: 1px solid var(--border-bright); padding: 2.5rem; border-radius: 24px; box-shadow: var(--shadow-glow); backdrop-filter: var(--glass-blur);">
                     <form id="contactForm" style="display: flex; flex-direction: column; gap: 1.5rem;">
-                        <input type="hidden" name="inquiry_type" value="General Inquiry">
+                        <div>
+                            <label for="contactInterest" style="display: block; margin-bottom: 0.5rem; font-size: 0.85rem; color: var(--text-secondary); font-weight: 500;">I'm interested in</label>
+                            <select id="contactInterest" name="inquiry_type" class="contact-select">
+                                <option>Shield pilot</option>
+                                <option>Cortex pilot</option>
+                                <option>Personal Care Agency OS pilot</option>
+                                <option>Integrity SDK design partnership</option>
+                                <option>Something else</option>
+                            </select>
+                        </div>
                         
                         <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
                             <div style="flex: 1; min-width: 180px;">
@@ -1163,7 +1274,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                         
                         <div>
                             <label style="display: block; margin-bottom: 0.5rem; font-size: 0.85rem; color: var(--text-secondary); font-weight: 500;">Message</label>
-                            <textarea id="contactMessage" name="message" placeholder="How can we collaborate?" required style="width: 100%; min-height: 140px; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border-main); background: rgba(0,0,0,0.2); color: var(--text-primary); font-family: var(--font-body); outline: none; resize: vertical; transition: var(--t-fast); font-size: 1rem;"></textarea>
+                            <textarea id="contactMessage" name="message" placeholder="Tell us about your agents, your workflow, and what you need to prove." required style="width: 100%; min-height: 140px; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border-main); background: rgba(0,0,0,0.2); color: var(--text-primary); font-family: var(--font-body); outline: none; resize: vertical; transition: var(--t-fast); font-size: 1rem;"></textarea>
                         </div>
                         
                         <button type="submit" id="contactSubmit" class="btn" style="width: 100%; padding: 16px; display: flex; justify-content: center; align-items: center; gap: 0.5rem; border: none; font-size: 1rem;">
@@ -1215,7 +1326,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                             name: data.name,
                             email: data.email,
                             message: data.message,
-                            inquiry_type: 'General Inquiry',
+                            inquiry_type: document.getElementById('contactInterest').value,
                             organization: 'Xibalba Solutions Site'
                         })
                     });
@@ -1243,7 +1354,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
         <div class="container footer-grid">
             <div class="footer-info">
                 <img src="XibalbaSolutionsLogo.png" alt="Xibalba Solutions Logo" class="footer-logo">
-                <p class="footer-desc">Security and trust infrastructure for AI agents.</p>
+                <p class="footer-desc">Security, memory, and proof infrastructure for autonomous AI agents. Wisconsin, United States.</p>
                 <div class="social-links">
                     <a href="https://x.com/JacobSVickers" target="_blank" aria-label="X (Twitter)" class="footer-social-link">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -1257,23 +1368,39 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                 </div>
             </div>
             <div class="footer-links-col">
-                <h4 class="footer-col-title">Solutions</h4>
+                <h4 class="footer-col-title">Products</h4>
                 <ul class="footer-links-list">
-                    <li><a href="#value-prop">Products</a></li>
-                    <li><a href="#industries">Industries</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener">Xibalba Shield</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener">Super-Cortex</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener">Integrity Core</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" rel="noopener">Integrity Console</a></li>
+                    <li><a href="#pilots">Personal Care Agency OS</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4 class="footer-col-title">Pilots &amp; Developers</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#pilots">Pilot programs</a></li>
+                    <li><a href="#developers">Build with Integrity</a></li>
+                    <li><a href="#projects">All projects</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener">Integrity Protocol Wiki</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener">Specification</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/STATUS.md" target="_blank" rel="noopener">Ecosystem status</a></li>
                 </ul>
             </div>
             <div class="footer-links-col">
                 <h4 class="footer-col-title">Company</h4>
                 <ul class="footer-links-list">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Let's Talk</a></li>
+                    <li><a href="#about">About Xibalba Solutions</a></li>
+                    <li><a href="#industries">Industries</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="mailto:jacob@xibalbasolutions.com">jacob@xibalbasolutions.com</a></li>
                 </ul>
             </div>
         </div>
         <div class="container footer-bottom">
-            <span>&copy; 2026 Xibalba Solutions LLC. All rights reserved.</span>
+            <span>&copy; 2026 Xibalba Solutions LLC. All rights reserved.</span><span class="footer-legal">Integrity Protocol software is MIT-licensed; readiness is documented in each repository.</span>
         </div>
     </footer>
 
