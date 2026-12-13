@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com 'sha256-PENBkSLsV0z7VGR0WJu1YNecko2b7zhRomAYicgbPA0=' 'sha256-h2VUrWzOCdvgu8A/8NPjwhFC8ne3C3RkxqpohN4i+Oo='; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https://integrity-protocol-backend.onrender.com; object-src 'none'; base-uri 'self'; form-action 'self' https://integrity-protocol-backend.onrender.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xibalba Solutions | AI Agent Security &amp; Trust Engineering</title>
     <link rel="canonical" href="https://xibalbasolutions.com/">
@@ -12,11 +14,11 @@
     <meta property="og:url" content="https://xibalbasolutions.com/">
     <link rel="icon" type="image/png" href="XibalbaSolutionsLogo.png">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+">
     <!-- Math Visualization Libraries (used by the collapsed Technical Deep-Dive panel) -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" integrity="sha384-wagZhIFgY4hD+7awjQjR4e2E294y6J2HSnd8eTNc15ZubTeQeVRZwhQJ+W6hnBsf" crossorigin="anonymous"></script>
 </head>
 <body>
     <nav>
@@ -127,7 +129,7 @@
                     <span style="font-size: 0.75rem; font-family: var(--font-mono); background: rgba(14,165,233,0.1); color: var(--color-brand-secondary); padding: 0.2rem 0.5rem; border-radius: 4px;">Host Containment</span>
                 </div>
                 <div style="margin-top: 1.5rem;">
-                    <a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" style="color: var(--color-brand-secondary); font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Shield on GitHub &rarr;</a>
+                    <a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener noreferrer" style="color: var(--color-brand-secondary); font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Shield on GitHub &rarr;</a>
                 </div>
             </div>
 
@@ -147,7 +149,7 @@
                     <span style="font-size: 0.75rem; font-family: var(--font-mono); background: rgba(59,130,246,0.1); color: var(--color-brand-primary); padding: 0.2rem 0.5rem; border-radius: 4px;">Base L2 Anchors</span>
                 </div>
                 <div style="margin-top: 1.5rem;">
-                    <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" style="color: var(--color-brand-primary); font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Core on GitHub &rarr;</a>
+                    <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener noreferrer" style="color: var(--color-brand-primary); font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Core on GitHub &rarr;</a>
                 </div>
             </div>
 
@@ -167,7 +169,7 @@
                     <span style="font-size: 0.75rem; font-family: var(--font-mono); background: rgba(245,158,11,0.1); color: #F59E0B; padding: 0.2rem 0.5rem; border-radius: 4px;">Sparse Merkle Trees</span>
                 </div>
                 <div style="margin-top: 1.5rem;">
-                    <a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" style="color: #F59E0B; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Super-Cortex on GitHub &rarr;</a>
+                    <a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener noreferrer" style="color: #F59E0B; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Super-Cortex on GitHub &rarr;</a>
                 </div>
             </div>
 
@@ -187,7 +189,7 @@
                     <span style="font-size: 0.75rem; font-family: var(--font-mono); background: rgba(16,185,129,0.1); color: #10B981; padding: 0.2rem 0.5rem; border-radius: 4px;">Approval Queues</span>
                 </div>
                 <div style="margin-top: 1.5rem;">
-                    <a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" style="color: #10B981; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Console on GitHub &rarr;</a>
+                    <a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" rel="noopener noreferrer" style="color: #10B981; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; text-decoration: none;">View Console on GitHub &rarr;</a>
                 </div>
             </div>
 
@@ -231,7 +233,7 @@
                     <span class="tech-toggle-label">Open the Technical Deep-Dive</span>
                     <span class="tech-toggle-arrow" aria-hidden="true">&darr;</span>
                 </button>
-                <span class="deepdive-links"><a class="deepdive-spec" href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener">Browse the Integrity Protocol Wiki &rarr;</a><a class="deepdive-spec" href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener">Read the specification &rarr;</a></span>
+                <span class="deepdive-links"><a class="deepdive-spec" href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener noreferrer">Browse the Integrity Protocol Wiki &rarr;</a><a class="deepdive-spec" href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener noreferrer">Read the specification &rarr;</a></span>
             </div>
         </div>
     </section>
@@ -845,7 +847,7 @@ allow_intent {
                                 Hard limits and soft incentives stay separate. Shield and BCC policy packs are the walls: permit, deny, escalate. AIS is the gradient inside those walls, fed back from signed telemetry through the Oracle, so access, limits, and autonomy expand as the agent earns volume and contract when it spends it. Local AIS is self-reported feedback; the authoritative score is re-derived server-side from signed evidence, never taken on the agent&rsquo;s word.
                             </p>
                             <p style="color: var(--text-secondary); line-height: 1.75;">
-                                Go deeper in the wiki: <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/ais.md" target="_blank" rel="noopener">AIS</a> &middot; <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/bcc.md" target="_blank" rel="noopener">Behavioral Commitment Chains</a> &middot; <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/did.md" target="_blank" rel="noopener">did:integrity</a>
+                                Go deeper in the wiki: <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/ais.md" target="_blank" rel="noopener noreferrer">AIS</a> &middot; <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/bcc.md" target="_blank" rel="noopener noreferrer">Behavioral Commitment Chains</a> &middot; <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/concepts/did.md" target="_blank" rel="noopener noreferrer">did:integrity</a>
                             </p>
                         </div>
                     </div>
@@ -861,7 +863,7 @@ allow_intent {
                     <div class="compliance-row">
                         <span>Agent Identity &amp; Access Control</span>
                         <span><code>On-Chain / HIPAA</code></span>
-                        <span><code><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" style="color: inherit; text-decoration: underline;">SovereignAgent.sol</a></code> identity wrapper with TEE-bound DID &amp; on-chain wallet</span>
+                        <span><code><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">SovereignAgent.sol</a></code> identity wrapper with TEE-bound DID &amp; on-chain wallet</span>
                     </div>
                     <div class="compliance-row">
                         <span>Tamper-proof Audit Trail</span>
@@ -891,7 +893,7 @@ allow_intent {
                 <h3 style="margin-bottom: 0.5rem;">For Developers &mdash; Integrate in 5 Lines</h3>
                 <p style="margin-bottom: 1.5rem;">The Integrity SDK (Python, v2.2) ships with native LangChain integration, TEE attestation, on-chain settlement, and BCC intent-locking out of the box.</p>
                 <div class="code-block">
-                    <div class="code-header"><span>Python</span><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" style="color: var(--text-muted); text-decoration: underline;">integrity-sdk v2.2</a></div>
+                    <div class="code-header"><span>Python</span><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: underline;">integrity-sdk v2.2</a></div>
 <pre><code><span class="code-kw">from</span> integrity_sdk <span class="code-kw">import</span> IntegrityClient
 
 client = IntegrityClient(did=<span class="code-str">"did:intg:0xA3f..."</span>, chain=<span class="code-str">"base"</span>)
@@ -929,8 +931,8 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
 
             <!-- CTA Buttons -->
             <div class="text-center" style="margin-top: 4rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" class="btn">Read the Protocol Spec &rarr;</a>
-                <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" class="btn-outline">View Docs on GitHub &rarr;</a>
+                <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener noreferrer" class="btn">Read the Protocol Spec &rarr;</a>
+                <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener noreferrer" class="btn-outline">View Docs on GitHub &rarr;</a>
             </div>
         </div>
     </section>
@@ -951,13 +953,13 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Jacob Vickers</h3>
                     <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">Founder, Xibalba Solutions</p>
                     <div class="social-links" style="display: flex; gap: 1rem; justify-content: center;">
-                        <a href="https://x.com/jacobvickers" target="_blank" aria-label="X (Twitter)" class="social-pill x-pill">
+                        <a href="https://x.com/jacobvickers" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="social-pill x-pill">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                         </a>
-                        <a href="https://linkedin.com/in/jacobvickers" target="_blank" aria-label="LinkedIn" class="social-pill in-pill">
+                        <a href="https://linkedin.com/in/jacobvickers" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-pill in-pill">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                         </a>
-                        <a href="https://github.com/XibalbaTechSol" target="_blank" aria-label="GitHub" class="social-pill gh-pill">
+                        <a href="https://github.com/XibalbaTechSol" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-pill gh-pill">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                         </a>
                     </div>
@@ -994,7 +996,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
             <span class="meta-label">About Xibalba Solutions</span>
             <h2>Security, Memory, and Proof for Autonomous Agents</h2>
             <p class="section-desc" style="max-width: 900px;">Xibalba Solutions LLC is a Wisconsin software company founded by Jacob Vickers. We build security, memory, and proof infrastructure for autonomous AI agents: systems that constrain what an agent may do, remember what it learned with provenance, and produce evidence an auditor can verify. Our work is organized around the Integrity Protocol &mdash; Integrity Core for identity, scoring, and signed receipts; Super-Cortex for governed agent memory; Xibalba Shield for local enforcement; Integrity Console for operators and auditors; and Personal Care Agency OS, our Medicaid personal-care pilot, where the same controls meet a regulated real-world workflow. We are early-stage and building in public: the code is on GitHub, the status docs state plainly what is production-ready and what is still testnet, and we work with design partners who need agents they can actually prove are safe.</p>
-            <p style="margin: 1.5rem 0 2.5rem;"><a href="https://github.com/XibalbaTechSol" target="_blank" rel="noopener">All Xibalba Solutions projects on GitHub &rarr;</a> &middot; <a href="mailto:jacob@xibalbasolutions.com">jacob@xibalbasolutions.com</a> &middot; Wisconsin, United States</p>
+            <p style="margin: 1.5rem 0 2.5rem;"><a href="https://github.com/XibalbaTechSol" target="_blank" rel="noopener noreferrer">All Xibalba Solutions projects on GitHub &rarr;</a> &middot; <a href="mailto:jacob@xibalbasolutions.com">jacob@xibalbasolutions.com</a> &middot; Wisconsin, United States</p>
             <h3>Our Projects</h3>
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.5rem; margin-top:1.5rem;">
             <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Integrity Core</h3><p style="margin:0 0 1rem; line-height:1.6;">The Integrity Protocol trust substrate: agent identity (did:integrity), Autonomous Integrity Score (AIS), signed policy packs and receipts, and Merkle anchoring on Base.</p><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/integrity-core &rarr;</a></div>
@@ -1006,7 +1008,7 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
 <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">Xibalba Solutions Site</h3><p style="margin:0 0 1rem; line-height:1.6;">The multi-page Xibalba Solutions site: Navigational AI, the AIS reward function, and the product pillars.</p><a href="https://github.com/XibalbaTechSol/xibalba-solutions-site" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/xibalba-solutions-site &rarr;</a></div>
 <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface);"><h3 style="margin:0 0 .5rem;">XibalbaTechSol.github.io</h3><p style="margin:0 0 1rem; line-height:1.6;">The client-facing Xibalba Solutions landing page for AI agent security and trust engineering.</p><a href="https://github.com/XibalbaTechSol/XibalbaTechSol.github.io" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.82rem; font-weight:700; text-decoration:none;">github.com/XibalbaTechSol/XibalbaTechSol.github.io &rarr;</a></div>
             </div>
-            <p style="margin-top:2rem; color:var(--text-muted);">Live surfaces: <a href="https://xibalba-shield.onrender.com" target="_blank" rel="noopener">Xibalba Shield</a> &middot; <a href="https://cortex-managed-pilot.onrender.com" target="_blank" rel="noopener">Super-Cortex managed pilot</a> &middot; <a href="https://integrity-console-test.onrender.com" target="_blank" rel="noopener">Integrity Console</a></p>
+            <p style="margin-top:2rem; color:var(--text-muted);">Live surfaces: <a href="https://xibalba-shield.onrender.com" target="_blank" rel="noopener noreferrer">Xibalba Shield</a> &middot; <a href="https://cortex-managed-pilot.onrender.com" target="_blank" rel="noopener noreferrer">Super-Cortex managed pilot</a> &middot; <a href="https://integrity-console-test.onrender.com" target="_blank" rel="noopener noreferrer">Integrity Console</a></p>
         </div>
     </section>
 
@@ -1043,14 +1045,14 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
             <h2>Build With the Integrity Protocol</h2>
             <p class="section-desc" style="max-width:900px;">The protocol is open source (MIT) and specified in the open. The six jobs are identity, rules, enforcement, evidence, feedback, and access &mdash; each with one authority, so you can adopt a piece without adopting everything: signed packs and receipts from the SDK, local enforcement from Shield, governed memory from Cortex, and optional Base anchoring when you want public proof. Anchoring and hosted services are evidence enhancements, never runtime dependencies.</p>
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:1.5rem; margin-top:2rem;">
-                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>1. Give an Agent an Identity</h3><p style="flex-grow:1; line-height:1.6;">Clone <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener">integrity-core</a>, install the CLI (<code>cd integrity-cli &amp;&amp; uv venv .venv &amp;&amp; uv pip install -e ".[dev]"</code>), then <code>integrity identity new</code> and <code>integrity register</code> &mdash; gas-free, off-chain, proof-of-possession registration with the Oracle. In Python, <code>integrity_sdk.integrity.auto()</code> gives an agent a persistent local identity and redacted, append-only telemetry in one line.</p><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/integrity-cli/README.md" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">CLI quickstart &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>1. Give an Agent an Identity</h3><p style="flex-grow:1; line-height:1.6;">Clone <a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener noreferrer">integrity-core</a>, install the CLI (<code>cd integrity-cli &amp;&amp; uv venv .venv &amp;&amp; uv pip install -e ".[dev]"</code>), then <code>integrity identity new</code> and <code>integrity register</code> &mdash; gas-free, off-chain, proof-of-possession registration with the Oracle. In Python, <code>integrity_sdk.integrity.auto()</code> gives an agent a persistent local identity and redacted, append-only telemetry in one line.</p><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/integrity-cli/README.md" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">CLI quickstart &rarr;</a></div>
                 <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>2. Gate Tool Calls, Keep Receipts</h3><p style="flex-grow:1; line-height:1.6;">Install the Claude Code hooks (<code>integrity hooks install</code>) or run the Shield gate daemon: every governed tool call is decided by a signed policy pack &mdash; permit, deny, or escalate &mdash; and written as a signed, hash-chained receipt you can verify offline. Missing or malformed decisions deny. Start in shadow mode, read what would have been blocked, then enforce.</p><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Shield on GitHub &rarr;</a></div>
-                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>3. Add Governed Memory via MCP</h3><p style="flex-grow:1; line-height:1.6;">Clone <a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener">super-cortex</a>, run <code>uv run super-cortex doctor</code>, and register it as an MCP server in Claude Code, Cursor, or your own runtime. Your existing agent does extraction with its own model &mdash; so it costs nothing extra &mdash; and memories without a verbatim source quote are rejected.</p><a href="https://github.com/XibalbaTechSol/super-cortex#mcp-server-configuration" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">MCP configuration &rarr;</a></div>
+                <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>3. Add Governed Memory via MCP</h3><p style="flex-grow:1; line-height:1.6;">Clone <a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener noreferrer">super-cortex</a>, run <code>uv run super-cortex doctor</code>, and register it as an MCP server in Claude Code, Cursor, or your own runtime. Your existing agent does extraction with its own model &mdash; so it costs nothing extra &mdash; and memories without a verbatim source quote are rejected.</p><a href="https://github.com/XibalbaTechSol/super-cortex#mcp-server-configuration" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">MCP configuration &rarr;</a></div>
                 <div style="border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;"><h3>4. Write a Pack or Adapter</h3><p style="flex-grow:1; line-height:1.6;">Regulation and control packs are deterministic, signed bundles evaluated by Shield/BCC &mdash; the Wisconsin Medicaid pack in Shield is a worked example. Third-party adapters build against the SDK conformance kit with declared capabilities and no authority to override a deny, sign receipts, or bypass tenant boundaries.</p><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener" style="font-family:var(--font-mono); font-size:.85rem; font-weight:700; text-decoration:none;">Read the specification &rarr;</a></div>
             </div>
             <div style="margin-top:2.5rem; border:1px solid var(--border-main); border-radius:16px; padding:1.5rem; background:var(--bg-surface); display:flex; flex-direction:column;">
                 <h3>Readiness, Stated Plainly</h3>
-                <p style="line-height:1.7;">Integrity Core is a strong <strong>testnet prototype</strong> today: identity, packs, receipts, hooks, the Oracle/AIS loop, and Base Sepolia anchoring are built and tested; mainnet deployment, multi-operator trust, and full SaaS tenancy/billing are in progress, and the repos track every gap in the open. Shield and Cortex run locally and independently right now, which is exactly what pilots are for. Start with the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener">Integrity Protocol Wiki</a>, the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/STATUS.md" target="_blank" rel="noopener">ecosystem status</a>, the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/WHITEPAPER.md" target="_blank" rel="noopener">whitepaper</a>, and the code &mdash; then come build with us. Issues and pull requests are welcome in every repository.</p>
+                <p style="line-height:1.7;">Integrity Core is a strong <strong>testnet prototype</strong> today: identity, packs, receipts, hooks, the Oracle/AIS loop, and Base Sepolia anchoring are built and tested; mainnet deployment, multi-operator trust, and full SaaS tenancy/billing are in progress, and the repos track every gap in the open. Shield and Cortex run locally and independently right now, which is exactly what pilots are for. Start with the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener noreferrer">Integrity Protocol Wiki</a>, the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/STATUS.md" target="_blank" rel="noopener noreferrer">ecosystem status</a>, the <a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/WHITEPAPER.md" target="_blank" rel="noopener noreferrer">whitepaper</a>, and the code &mdash; then come build with us. Issues and pull requests are welcome in every repository.</p>
             </div>
         </div>
     </section>
@@ -1356,13 +1358,13 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                 <img src="XibalbaSolutionsLogo.png" alt="Xibalba Solutions Logo" class="footer-logo">
                 <p class="footer-desc">Security, memory, and proof infrastructure for autonomous AI agents. Wisconsin, United States.</p>
                 <div class="social-links">
-                    <a href="https://x.com/JacobSVickers" target="_blank" aria-label="X (Twitter)" class="footer-social-link">
+                    <a href="https://x.com/JacobSVickers" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="footer-social-link">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                     </a>
-                    <a href="https://linkedin.com/in/jacobvickers" target="_blank" aria-label="LinkedIn" class="footer-social-link">
+                    <a href="https://linkedin.com/in/jacobvickers" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social-link">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                     </a>
-                    <a href="https://github.com/XibalbaTechSol" target="_blank" aria-label="GitHub" class="footer-social-link">
+                    <a href="https://github.com/XibalbaTechSol" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer-social-link">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                     </a>
                 </div>
@@ -1370,10 +1372,10 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
             <div class="footer-links-col">
                 <h4 class="footer-col-title">Products</h4>
                 <ul class="footer-links-list">
-                    <li><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener">Xibalba Shield</a></li>
-                    <li><a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener">Super-Cortex</a></li>
-                    <li><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener">Integrity Core</a></li>
-                    <li><a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" rel="noopener">Integrity Console</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/xibalba-shield" target="_blank" rel="noopener noreferrer">Xibalba Shield</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/super-cortex" target="_blank" rel="noopener noreferrer">Super-Cortex</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core" target="_blank" rel="noopener noreferrer">Integrity Core</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-console" target="_blank" rel="noopener noreferrer">Integrity Console</a></li>
                     <li><a href="#pilots">Personal Care Agency OS</a></li>
                 </ul>
             </div>
@@ -1383,9 +1385,9 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
                     <li><a href="#pilots">Pilot programs</a></li>
                     <li><a href="#developers">Build with Integrity</a></li>
                     <li><a href="#projects">All projects</a></li>
-                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener">Integrity Protocol Wiki</a></li>
-                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener">Specification</a></li>
-                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/STATUS.md" target="_blank" rel="noopener">Ecosystem status</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/wiki/index.md" target="_blank" rel="noopener noreferrer">Integrity Protocol Wiki</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/docs/SPEC.md" target="_blank" rel="noopener noreferrer">Specification</a></li>
+                    <li><a href="https://github.com/XibalbaTechSol/integrity-core/blob/main/STATUS.md" target="_blank" rel="noopener noreferrer">Ecosystem status</a></li>
                 </ul>
             </div>
             <div class="footer-links-col">
@@ -1405,8 +1407,8 @@ result = <span class="code-kw">await</span> client.execute_with_integrity(
     </footer>
 
     <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function() {
             renderMathInElement(document.body, {
