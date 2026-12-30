@@ -2,6 +2,16 @@
 
 This repository is the public landing page for **Xibalba Solutions**, at [xibalbatechsol.github.io](https://xibalbatechsol.github.io/) (custom domain: `xibalbasolutions.com`). It's a client-facing business page introducing Xibalba Shield, Integrity Core, and Xibalba Cortex, built to get prospective clients to reach out for a free conversation / design-partner engagement — not a developer or investor pitch deck.
 
+## Identity (Three Tiers)
+
+The landing page presents Xibalba's three-tier agent identity stack — strictly layered, lower tiers authoritative:
+
+1. **Sovereign identity** — Integrity DID (`did:integrity:…`, Ed25519) registered in `XibalbaAgentRegistry`/`AgentRegistry` on Base; controller/guardian bound, memory anchored, AIS accrues here. Source of truth.
+2. **Confined actor** — policy-confined `SovereignAgent` execution behind BCC gating: custody, spend/policy limits, and containment enforced in code.
+3. **Public passport** — canonical ERC-8004 record: discovery, `agentWallet`, reputation portability, payments surface. A verified projection of Tier 1, never a replacement.
+
+Separately, the **verification ladder** (AIS ceilings: Sovereign 600 / Linked 850 / Institutional 1000) measures how strongly identity is proven — see integrity-core `docs/wiki/concepts/identity-ceiling.md` and `identity-tiers.md`.
+
 ## Structure
 
 - `index.html`, `style.css`, `script.js` — the landing page itself. Hand-written static HTML/CSS/JS, no build step.
